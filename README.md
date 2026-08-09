@@ -19,4 +19,4 @@ redistributed as representative of the completed project.
 A proper open-source license will be selected once the project reaches a
 sufficiently complete and stable state.
 
-Copyright © 2026 [Project/Organization Name]. All rights reserved.
+Copyright © 2026 Kay Chess. All rights reserved.
